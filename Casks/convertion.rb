@@ -1,6 +1,6 @@
 cask "convertion" do
-  version "1.9.2"
-  sha256 "3cebeaefb98614c506b1b71963db19e0993be4753dc8097a9e057188fd16b744"
+  version "1.9.3"
+  sha256 "50bc987e6f5ffb4997322ae661aa66236fa12bc21ffd0c976467d76ee2189ea3"
 
   url "https://convertion.app/releases/Convertion-#{version}.zip"
   name "Convertion"
